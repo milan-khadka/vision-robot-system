@@ -1,0 +1,12 @@
+# This file lists the dependencies for the project. You can install them using pip:
+# pip install -r requirements.txt
+# The dependencies include:
+# - opencv-python: A library for computer vision tasks.
+# - numpy: A library for numerical computations.
+# - streamlit: A framework for building web applications.
+# - matplotlib: A library for creating static, animated, and interactive visualizations in Python.
+
+opencv-python
+numpy
+streamlit
+matplotlib
